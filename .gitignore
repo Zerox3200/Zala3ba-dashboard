@@ -9,3 +9,4 @@ node_modules/
 # Ignore all files in the package-lock.json file
 package-lock.json
 config.bat
+.env
